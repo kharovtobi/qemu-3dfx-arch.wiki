@@ -37,7 +37,8 @@ djgpp-gcc (AUR Compile)
 
 **Installing djpp-djcrx**
 1. Install djgpp-djcrx-bootstrap
-2. Install djgpp-djcrx
-3. Run command
+2. Install djgpp-gcc
+3. Install djgpp-djcrx
+4. Run command
 
         $ sudo ln -sf usr/bin/i686-pc-msdosdjgpp-dxe3gen /usr/bin/dxe3gen
