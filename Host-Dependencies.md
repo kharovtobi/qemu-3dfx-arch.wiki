@@ -4,7 +4,7 @@ This section is to install dependencies required for a successful build
 - Windows dependencies requires MSYS2!
 - `${MINGW_PACKAGE_PREFIX}` means its either UCRT64 or MINGW64
 
-## Windows Mininal
+## Windows Minimal
     base-devel 
     git 
     ninja 
