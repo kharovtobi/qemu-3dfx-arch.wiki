@@ -78,7 +78,7 @@ This section is to install dependencies required for a successful build
     ${MINGW_PACKAGE_PREFIX}-libnfs
     ${MINGW_PACKAGE_PREFIX}-libpng
     ${MINGW_PACKAGE_PREFIX}-libpsl
-    {MINGW_PACKAGE_PREFIX}-libslirp
+    ${MINGW_PACKAGE_PREFIX}-libslirp
 	${MINGW_PACKAGE_PREFIX}-libssh
     ${MINGW_PACKAGE_PREFIX}-libssh2
     ${MINGW_PACKAGE_PREFIX}-libtasn1
