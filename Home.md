@@ -1,2 +1,14 @@
-# Welcome to the qemu-3dfx-arch wiki!
-Witness, experience and share your thoughts on modern CPU/GPU prowess for retro Windows games on Apple Silicon macOS, Windows 10/11 and modern Linux. Most games can be installed and played in pristine condition without the hassle of hunting down unofficial, fan-made patches to play them on Windows 10/later or modern Linux/Wine.
+ # QEMU-3dfx-arch Home page
+ 
+ Welcome to the qemu-3dfx-arch wiki!
+ (work in progress)
+
+## For Beginners
+* [Getting started](https://github.com/kharovtobi/qemu-3dfx-arch/wiki/Getting-Started) (WIP)
+
+## Preparations and Compiling QEMU
+* [Preparations](https://github.com/kharovtobi/qemu-3dfx-arch/wiki/Preparation) (WIP)
+  * [Host Dependencies](https://github.com/kharovtobi/qemu-3dfx-arch/wiki/Host-Dependencies)
+  * [Wrapper Dependencies](https://github.com/kharovtobi/qemu-3dfx-arch/wiki/Wrapper-Dependencies)
+## Installing Windows systems
+* [Installing Windows 98](https://github.com/kharovtobi/qemu-3dfx-arch/wiki/Windows-98)

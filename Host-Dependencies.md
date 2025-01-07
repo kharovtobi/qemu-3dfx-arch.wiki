@@ -32,7 +32,7 @@ This section is to install dependencies required for a successful build
     ${MINGW_PACKAGE_PREFIX}-python-distlib
     ${MINGW_PACKAGE_PREFIX}-python-sphinx
     ${MINGW_PACKAGE_PREFIX}-python-sphinx_rtd_theme
-    ${MINGW_PACKAGE_PREFIX}-angleproject"
+    ${MINGW_PACKAGE_PREFIX}-angleproject
     ${MINGW_PACKAGE_PREFIX}-tools-git
     ${MINGW_PACKAGE_PREFIX}-autotools
     ${MINGW_PACKAGE_PREFIX}-binutils
