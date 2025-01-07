@@ -11,4 +11,4 @@
   * [Host Dependencies](https://github.com/kharovtobi/qemu-3dfx-arch/wiki/Host-Dependencies)
   * [Wrapper Dependencies](https://github.com/kharovtobi/qemu-3dfx-arch/wiki/Wrapper-Dependencies)
 ## Installing Windows systems
-* [Installing Windows 98](https://github.com/kharovtobi/qemu-3dfx-arch/wiki/Windows-98)
+* [Installing Windows 98](https://github.com/kharovtobi/qemu-3dfx-arch/wiki/Windows-98) (WIP)
