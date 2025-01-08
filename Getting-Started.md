@@ -3,7 +3,7 @@ Welcome to QEMU-3dfx! (arch)
 
 ## What is it?
 
-[QEMU-3dfx]((https://github.com/kjliew/qemu-3dfx) is a patch of QEMU created by kjliew that adds OpenGL/Glide Passthrough without using a dedicated GPU as a passthrough and runs games faster while on Windows 9x to Windows NT. Introduced in VOGONS fourms around 2018, It has been praised as a viable alternative to PCem and 86box. 
+[QEMU-3dfx](https://github.com/kjliew/qemu-3dfx) is a patch of QEMU created by kjliew that adds OpenGL/Glide Passthrough without using a dedicated GPU as a passthrough and runs games faster while on Windows 9x to Windows NT. Introduced in VOGONS fourms around 2018, It has been praised as a viable alternative to PCem and 86box. 
 
 Because **QEMU uses virtualization rather than emulation!**
 
