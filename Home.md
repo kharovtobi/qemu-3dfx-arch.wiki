@@ -4,7 +4,7 @@
  (work in progress)
 
 ## For Beginners
-* [Getting started](https://github.com/kharovtobi/qemu-3dfx-arch/wiki/Getting-Started) (WIP)
+* [Getting started](https://github.com/kharovtobi/qemu-3dfx-arch/wiki/Getting-Started)
 
 ## Preparations and Compiling QEMU
 * [Preparations](https://github.com/kharovtobi/qemu-3dfx-arch/wiki/Preparation) (WIP)
