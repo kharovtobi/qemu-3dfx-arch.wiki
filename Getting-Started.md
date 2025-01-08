@@ -14,7 +14,7 @@ Because **QEMU uses virtualization rather than emulation!**
 
 In short it uses dlls as "wrappers" in guest machines and passthrough into the Guest machine by using mesapt and glidept. But the application your running will become fullscreen.
 
-If you don't know, it means faster FPS than emulation.
+If you don't know, it means more FPS and faster performance than emulation.
 
 ## How to Install it?
 Unfortunately kjliew does not provide binaries to the public unless you donate to him or compile it by yourself.
