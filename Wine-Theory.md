@@ -26,9 +26,9 @@ This leaves the other question, "how does it work?" Simple, kjliew added a small
 Here is a simplified example of running DirectX 9 game calling to mesapt.
 
 ```
-                      Guest Machine                    |          Host Machine
+                      Guest Machine                     |          Host Machine
 DX9 Game -> d3d9.dll -> wined3d.dll ->  opengl32.dll -> | -> mesapt -> QEMU -> GPU
-                                                       |  
+                                                        |  
 ```
 I tried reverse engineering it, but I don't know what OpenGL stuff works so it definitely does'nt work so I gave up and used Looking Glass instead.
 
