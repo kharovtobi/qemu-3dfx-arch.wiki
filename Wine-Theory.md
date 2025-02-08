@@ -8,7 +8,7 @@ After reading countless posts on the internet, I have a theory.
 
 **OpenGL Wrapper to WineD3D**
 
-This theory is that the wine wrapper calls from `opengl32.dll`, It works because WineD9x works with slow fps,  but if used with the vanilla Wine binaries especially latest versions causes one of the problems
+This theory is that the wine wrapper calls from `opengl32.dll`, It works because Wine9x works with slow fps, but if used with the vanilla Wine binaries especially latest versions causes one of the problems
 
 WineD3D 1.87-1.9.7: Crash to desktop
 
