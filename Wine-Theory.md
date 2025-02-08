@@ -121,8 +121,6 @@ BOOL wined3d_passthru_init(const struct wined3d_gl_info *gl_info)
     return FALSE;
 }
 ```
-  
-hope someone make it work...
 
 Credits
 1. https://msfn.org/board/topic/183296-compiling-newer-wined3d-for-98se-andor-xp
